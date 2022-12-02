@@ -17,4 +17,7 @@ python3-sphinx-rtd-theme  \
 python3-sphinxcontrib.apidoc  \
 python3-subunit python3-testtools  \
 python3-virtualenv swig uuid-dev
+
+make edison_defconfig
+make all
 ```
