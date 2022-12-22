@@ -19,5 +19,6 @@ python3-subunit python3-testtools  \
 python3-virtualenv swig uuid-dev
 
 make edison_defconfig
-make all
+make -j$(nproc) deb-pkg
+make -j$(nproc) tar-pkg
 ```
